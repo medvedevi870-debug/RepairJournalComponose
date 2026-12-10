@@ -118,4 +118,4 @@ fun DetailScreen(navController: NavController, ticketId: Long?, viewModel: Ticke
             }
         } ?: Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
     }
-}
+}git add .
